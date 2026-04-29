@@ -1,0 +1,61 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.cuadros{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(8,1fr);
+    grid-template-rows: repeat(3,1fr);
+}
+.producto{
+    border: 2px solid gray ;
+    border-radius: 16px;
+    height: 250px;
+}
+.producto{
+    margin: 2px;
+}
+.descuento{
+    background-color: yellow;
+    margin-top:15px ;
+    width:75px ;
+    border-radius:0 8px 8px 0 ;
+    color: white;
+}
+.texto{
+    text-align: center;
+}
+.precios{
+    text-align: center;
+}
+.colores{
+    text-align: center;
+}
+.circulo{
+    width: 20px;
+    background: black;
+    border-radius: 50%;
+    margin: 2px;
+}
+.linea{
+    text-align: center;
+}
+.btn-bn{
+    display: flex;
+    border: 2px solid black;
+    border-radius: 25px;
+    height: 30px;
+    transition: all 0.3s;
+    cursor: pointer;
+    background: white;
+    color: black;
+    padding: 5px;
+}
+.btn-bn:hover {
+    background: black;
+    color: white;
+}
